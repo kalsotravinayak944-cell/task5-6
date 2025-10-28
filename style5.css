@@ -1,0 +1,110 @@
+body{
+
+    background-color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.box {
+    background-color: white;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.1);
+    margin: 100px;
+    margin-right: 40px;
+     margin-left: 40px;
+    
+}
+.text{
+
+    flex: 1;
+    padding-right: 40px;
+}
+.text h1{
+
+    color: #333;
+    font-size: 26px;
+    margin-bottom: 40px;
+    margin-left: 40px;
+}
+.text p{
+
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    font-size: 17px;
+    margin-left: 40px;
+
+}
+.feature {
+
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px 30px;
+    margin: 25px 0;
+    margin-left: 40px;
+
+
+}
+.tatoo img {
+
+    margin-left: -230px;
+}
+
+
+.icons {
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+.icons img {
+
+    width: 35px;
+    height: 35px;
+}
+.paragraph h4 {
+
+    margin: 0;
+    font-size: 15px;
+    color: #222;
+
+}
+.paragraph p{
+
+    margin: 0;
+    font-size: 13px;
+    color: #666;
+}
+
+button {
+
+    background-color: #00b894;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 40px;
+}
+button:hover {
+    background-color: #009d7f ;
+
+}
+.image img {
+
+    width: 470px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    margin-right: 20px;
+}
+
